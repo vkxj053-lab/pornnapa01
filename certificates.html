@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกียรติบัตร</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- CSS ชุดเดิม (ส่วนเมนูและโครงสร้างหลัก) --- */
+        body { font-family: 'Sarabun', sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; }
+        nav { background-color: #2c3e50; overflow: hidden; position: sticky; top: 0; z-index: 100; }
+        nav a { float: left; display: block; color: white; text-align: center; padding: 15px 20px; text-decoration: none; font-size: 1.1em; }
+        nav a:hover { background-color: #34495e; }
+        nav a.active { background-color: #e74c3c; font-weight: bold; }
+        .container { max-width: 900px; margin: 40px auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 10px; }
+        @media (max-width: 600px) { nav a { float: none; width: 100%; box-sizing: border-box; } }
+
+        /* --- CSS แก้ไขใหม่สำหรับแกลเลอรีผสมแนวตั้ง/แนวนอน --- */
+        
+        .gallery {
+            display: flex;           /* ใช้ Flexbox แทน Grid */
+            flex-wrap: wrap;         /* อนุญาตให้ปัดตกบรรทัดใหม่ถ้าที่เต็ม */
+            gap: 25px;               /* ระยะห่างระหว่างกล่อง */
+            justify-content: center; /* จัดให้อยู่กึ่งกลางหน้ากระดาษ */
+            margin-top: 30px;
+        }
+
+        .cert-box {
+            /* ไม่กำหนดความกว้างตายตัว ปล่อยให้ยืดหดตามรูป */
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            /* กำหนดให้กล่องไม่กว้างจนเกินไปในหน้าจอใหญ่ */
+            max-width: 100%; 
+        }
+        
+        .cert-box:hover {
+            transform: translateY(-5px); /* ขยับขึ้นเล็กน้อยเมื่อเอาเมาส์ชี้ */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* หัวใจสำคัญของการจัดรูปผสม */
+        .cert-box img {
+            /* กำหนดความสูงตายตัว (แก้ตัวเลขนี้ได้ถ้าอยากได้รูปใหญ่ขึ้น/เล็กลง) */
+            height: 280px; 
+            
+            /* ให้ความกว้างปรับอัตโนมัติตามสัดส่วนรูป */
+            width: auto;
+            
+            /* ป้องกันรูปทะลุกรอบในมือถือ */
+            max-width: 100%; 
+            
+            /* ทำให้เห็นภาพทั้งหมดโดยไม่ถูกตัด (สำคัญมากสำหรับเกียรติบัตร) */
+            object-fit: contain; 
+            
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        /* คำอธิบายใต้ภาพ */
+        .cert-desc {
+            margin-top: 15px;
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 0.95em;
+        }
+
+        /* ปรับสำหรับมือถือ */
+        @media (max-width: 600px) {
+            .cert-box img {
+                height: auto;  /* ในมือถือ ให้ความสูงปรับอิสระ */
+                width: 100%;   /* ให้ความกว้างเต็มจอ */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">ประวัติส่วนตัว</a>
+        <a href="favorites.html">สิ่งที่ชอบ</a>
+        <a href="hobbies.html">งานอดิเรก</a>
+        <a href="certificates.html" class="active">เกียรติบัตร</a>
+    </nav>
+
+    <div class="container">
+        <h1>เกียรติบัตรและผลงาน</h1>
+        <p style="color: #666;">(รวม 2 แนวนอน และ 1 แนวตั้ง)</p>
+        
+        <div class="gallery">
+            <div class="cert-box">
+                <img src="https://scontent-bkk1-2.xx.fbcdn.net/v/t1.15752-9/624260772_827901729956084_407302389012114381_n.jpg?stp=dst-jpg_s526x395_tt6&_nc_cat=104&ccb=1-7&_nc_sid=0024fc&_nc_ohc=KjZiybUDYpQQ7kNvwHkXjuu&_nc_oc=AdkXgTTzwK3DDNCduypMntAaBtP2P69kMTF2ejfuerrzXnH92iqhH17eY07WWhLjRE4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-bkk1-2.xx&oh=03_Q7cD4gFO_XY8Vp2NbFAOYJJy77wrdRwh56_JlF93t7KvKiEong&oe=69A78A23" alt="เกียรติบัตรแนวนอน 1">
+                <div class="cert-desc"></div>
+            </div>
+
+            <div class="cert-box">
+                <img src="https://scontent-bkk1-2.xx.fbcdn.net/v/t1.15752-9/626143767_901040979178598_2890332277763995008_n.jpg?stp=dst-jpg_s526x395_tt6&_nc_cat=100&ccb=1-7&_nc_sid=0024fc&_nc_ohc=c1A190Vb42AQ7kNvwEvCL84&_nc_oc=AdnTQsfdl9sqGYtE1d5tLr29-vpVdRTJkYKveGz0BZU9cuQlcGW055YIxUa0BKPlHJs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-bkk1-2.xx&oh=03_Q7cD4gG7AtmJD00eAzLmRJpu6mRS_rrmvhD4G-W-TsQx10fyIQ&oe=69A78C97" alt="เกียรติบัตรแนวนอน 2">
+                <div class="cert-desc"></div>
+            </div>
+
+            <div class="cert-box">
+                <img src="https://scontent-bkk1-2.xx.fbcdn.net/v/t1.15752-9/619925254_712072985176003_4513683932061813403_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=9f807c&_nc_ohc=c0FLEEFquUoQ7kNvwGVIPrZ&_nc_oc=AdkBzQh3AuXVzO8-Ru1wKqxGpeBesyPHdNh9eqiUg38sj2huu5uzyMcFl6C5ZQY-324&_nc_zt=23&_nc_ht=scontent-bkk1-2.xx&oh=03_Q7cD4gEOZrRxy8_WjtTzkdtkqgcL8itD_yXCcpAkyrx0vmtDPA&oe=69A7823F" alt="เกียรติบัตรแนวตั้ง">
+                <div class="cert-desc"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

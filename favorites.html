@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สิ่งที่ชอบ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS ชุดเดิม */
+        body { font-family: 'Sarabun', sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; }
+        nav { background-color: #2c3e50; overflow: hidden; position: sticky; top: 0; z-index: 100; }
+        nav a { float: left; display: block; color: white; text-align: center; padding: 15px 20px; text-decoration: none; font-size: 1.1em; }
+        nav a:hover { background-color: #34495e; }
+        nav a.active { background-color: #e74c3c; font-weight: bold; }
+        .container { max-width: 800px; margin: 40px auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 10px; }
+
+        /* สไตล์เฉพาะหน้า Favorites */
+        .fav-list { list-style: none; padding: 0; }
+        .fav-item { background: #ecf0f1; margin-bottom: 15px; padding: 20px; border-radius: 8px; display: flex; align-items: center; transition: transform 0.2s; }
+        .fav-item:hover { transform: translateX(10px); background: #dfe6e9; }
+        .fav-icon { font-size: 2.5em; margin-right: 20px; width: 50px; text-align: center; }
+        .fav-content h3 { margin: 0 0 5px 0; color: #2980b9; }
+        .fav-content p { margin: 0; }
+        
+        @media (max-width: 600px) { nav a { float: none; width: 100%; box-sizing: border-box; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">ประวัติส่วนตัว</a>
+        <a href="favorites.html" class="active">สิ่งที่ชอบ</a>
+        <a href="hobbies.html">งานอดิเรก</a>
+        <a href="certificates.html">เกียรติบัตร</a>
+    </nav>
+
+    <div class="container">
+        <h1>สิ่งที่ชื่นชอบ</h1>
+        <ul class="fav-list">
+            <li class="fav-item">
+                <div class="fav-icon">🍜</div>
+                <div class="fav-content">
+                    <h3>อาหารที่ชอบ</h3>
+                    <p>ก๋วยเตี๋ยวเรือ, ข้าวมันไก่, ชาบู</p>
+                </div>
+            </li>
+            <li class="fav-item">
+                <div class="fav-icon">🎨</div>
+                <div class="fav-content">
+                    <h3>สีที่ชอบ</h3>
+                    <p>สีฟ้า, สีชมพู, สีม่วง</p>
+                </div>
+            </li>
+            <li class="fav-item">
+                <div class="fav-icon">🎬</div>
+                <div class="fav-content">
+                    <h3>ภาพยนตร์/ซีรีส์</h3>
+                    <p>Harry Potter, Marvel Movies</p>
+                </div>
+            </li>
+             <li class="fav-item">
+                <div class="fav-icon">🎵</div>
+                <div class="fav-content">
+                    <h3>แนวเพลง</h3>
+                    <p>Pop</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>

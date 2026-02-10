@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประวัติส่วนตัว</title>
+    <link href="https://scontent-bkk1-2.xx.fbcdn.net/v/t39.30808-6/408598122_385286590736854_2147339346382591078_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=wyGPUaDl0awQ7kNvwGktDGy&_nc_oc=Adl6bUJ4-F_7AfqPoRo7lczUEGqfdT6KnhkE29YiG7jmePX1YIZDYOFxA0GeZRZhJ9w&_nc_zt=23&_nc_ht=scontent-bkk1-2.xx&_nc_gid=0Pi0FIUl73ryopq6JJmt9A&oh=00_AfoXNmqqY1JZ2Si9kS09PPTHlp1BvmDZ_SXQNIfsl-jxiA&oe=697DF7BA" rel="stylesheet">
+    <style>
+        /* CSS พื้นฐาน (ใส่เหมือนกันทุกหน้าเพื่อให้ธีมเหมือนกัน) */
+        body { font-family: 'Sarabun', sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; }
+        
+        /* เมนูบาร์ */
+        nav { background-color: #2c3e50; overflow: hidden; position: sticky; top: 0; z-index: 100; }
+        nav a { float: left; display: block; color: white; text-align: center; padding: 15px 20px; text-decoration: none; font-size: 1.1em; }
+        nav a:hover { background-color: #34495e; }
+        nav a.active { background-color: #e74c3c; font-weight: bold; }
+
+        .container { max-width: 800px; margin: 40px auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 10px; display: inline-block; }
+        
+        /* สไตล์เฉพาะหน้า */
+        .profile-header { text-align: center; margin-bottom: 30px; }
+        .profile-img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 5px solid #ecf0f1; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .info-row { display: flex; border-bottom: 1px solid #eee; padding: 15px 0; }
+        .info-label { width: 30%; font-weight: bold; color: #7f8c8d; }
+        .info-value { width: 70%; }
+        
+        @media (max-width: 600px) { nav a { float: none; width: 100%; box-sizing: border-box; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="active">ประวัติส่วนตัว</a>
+        <a href="favorites.html">สิ่งที่ชอบ</a>
+        <a href="hobbies.html">งานอดิเรก</a>
+        <a href="certificates.html">เกียรติบัตร</a>
+    </nav>
+
+    <div class="container">
+        <div class="profile-header">
+    
+            <img src="https://scontent-bkk1-2.xx.fbcdn.net/v/t39.30808-1/408598122_385286590736854_2147339346382591078_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=104&ccb=1-7&_nc_sid=e99d92&_nc_ohc=6FruSKtMlnoQ7kNvwFEduEJ&_nc_oc=AdlnatG42T22HAmy4fQf8yfKrWFpbBc6xewBCphAfjol8mmteOeq_cqZ4kCjYW_eHK0&_nc_zt=24&_nc_ht=scontent-bkk1-2.xx&_nc_gid=_pKSfQsEgzACljBsyMzPOg&oh=00_Afs0yri2ELmcQWTJRXFabUdnv5XQCZLWivpz7NUYLOm1gA&oe=6985E680" alt="รูปโปรไฟล์ของฉัน" class="profile-img">
+            
+            <h1>นางสาวพรนภา ชาวสวน</h1>
+            <p style="font-size: 1.2em; color: #7f8c8d;">นักเรียน / นักศึกษา</p>
+        </div>
+
+        <div class="info-row"><div class="info-label">ชื่อเล่น</div><div class="info-value">บัว</div></div>
+        <div class="info-row"><div class="info-label">วันเกิด</div><div class="info-value">10 เมษายน 2551</div></div>
+        <div class="info-row"><div class="info-label">อายุ</div><div class="info-value">17 ปี</div></div>
+        <div class="info-row"><div class="info-label">ที่อยู่</div><div class="info-value">7/14 บ้านหนองแวงเนินสวัสดิ์</div></div>
+        <div class="info-row"><div class="info-label">คติประจำใจ </div><div class="info-value">ความพยายามอยู่ที่ไหน ความสำเร็จอยู่ที่นั่น</div></div>
+    </div>
+
+</body>
+</html>
